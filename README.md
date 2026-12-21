@@ -30,7 +30,9 @@ Review [SKILL.md](SKILL.md) before installing. Alternatively, copy this folder i
 
 > Use skill-waypoint to review which installed skills fit this task before starting it.
 
-In hosts that support named invocation, use `$skill-waypoint`. Codex metadata permits automatic selection when relevant; installation does not guarantee invocation on every turn.
+In Codex CLI, type `$skill-waypoint` in your prompt to invoke it explicitly. For other hosts, use their documented skill picker or invocation syntax.
+
+Starting with Codex CLI 0.176.0, the initial skill list shown to the model omits descriptions by default. Waypoint permits automatic invocation, but a request that matches only its description may skip it. Mention `$skill-waypoint` when you want it to route the task. See the [Codex skill discovery documentation](https://learn.chatgpt.com/docs/build-skills#skill-descriptions-in-codex-cli).
 
 ## How it works
 
